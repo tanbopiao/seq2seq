@@ -34,3 +34,15 @@ If you use this code for academic purposes, please cite it as:
 ```
 
 This is not an official Google product.
+
+---
+
+## 保存说明（tanbopiao 保存线收编）
+
+> 本仓库为 tanbopiao 保存线收编仓（2026-11-29 落位），用于架构研究与深读，文章发布于 huodouai.com 生态社区（agentcontent 频道）；不用于对外服务分发。
+
+- 上游：google/seq2seq（已归档，末次提交 2020-10）
+- 许可：Apache-2.0（归外，可按许可对外服务）
+- 保存定位：序列到序列框架的早期完整实现：数据管线、注意力机制与评测协议的工程参照
+- 保存价值：Seq2Seq＋注意力范式的奠基工程样本：数据变换管线、解码器设计与 BLEU 评测协议的完整实现
+- 利用方案：深读（数据管线与注意力实现）；归外可服务化（翻译/摘要 MCP 候选）
